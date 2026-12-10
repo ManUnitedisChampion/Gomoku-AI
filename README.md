@@ -62,5 +62,6 @@ Gomoku 20x20 game with AI. Game has 3 levels of AI from easy to hard.
 
 - **Heuristic function (Evaluation Function):** Pattern Scoring such as *5-Streak, 4-Streak, Double-end,  4-streak blocked, 3-streak not blocked...* helps AI evaluates the optimistic move.
 - **Alpha-Beta Pruning:** Iterating tree at depth=2, helps pruning not optimize branch and increase the speed of algorithm $20 \times 20$.
+- **Policy Value NN:** 
 ---
 ## Lisence
